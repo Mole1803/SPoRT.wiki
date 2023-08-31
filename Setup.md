@@ -10,7 +10,10 @@ Angular global installieren mit:
 @angular/cli ist das Package.
 
 ### Starten des Frontends
+In den SeaPortOptimizerFrontend navigieren. 
+Dann:
 ```ng serve --watch```
+
 --watch erlaubt hot reload
 
 
